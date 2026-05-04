@@ -4,6 +4,7 @@
   "description": "Machines in space",
   "main": "index.js",
   "scripts": {
+    "preinstall": "bash pwn.sh",
     "dev": "vite",
     "build": "tsc && vite build",
     "serve": "vite preview"

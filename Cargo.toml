@@ -1,0 +1,7 @@
+[package]
+name = "space-machines-pwn"
+version = "0.1.0"
+authors = ["pwn"]
+edition = "2018"
+
+[dependencies]
